@@ -1,0 +1,67 @@
+name: Bug 报告
+description: 报告 Gravity Watch 3D（Web 演示器或原生 iOS/watchOS 工程）中的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈问题！请尽量详细描述，以便我们快速定位和修复。
+  - type: dropdown
+    id: component
+    attributes:
+      label: 涉及的部分
+      description: 问题出现在哪个部分？
+      options:
+        - Web 3D 演示器（根目录，浏览器）
+        - 原生 iOS 伴侣工坊（GravityWatchStudio）
+        - 原生 watchOS 表盘应用（GravityWatchFaceWatch）
+        - CI / 构建流程
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 清晰简洁地描述遇到的问题
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请提供可复现问题的具体步骤
+      placeholder: |
+        1. 打开 ...
+        2. 点击 ...
+        3. 出现 ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+    validations:
+      required: false
+  - type: input
+    id: browser-env
+    attributes:
+      label: 浏览器类型与版本（如涉及 Web 演示器）
+      placeholder: 例如 Chrome 131 / Safari 18 / Firefox 132
+    validations:
+      required: false
+  - type: input
+    id: apple-env
+    attributes:
+      label: 设备与系统版本（如涉及 iOS/watchOS 应用）
+      placeholder: 例如 iPhone 15 Pro / iOS 17.4，Apple Watch Ultra 2 / watchOS 10.4
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: 其他信息
+      description: 控制台报错信息、截图、日志等
+    validations:
+      required: false
